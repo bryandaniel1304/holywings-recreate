@@ -1,0 +1,34 @@
+{
+  "name": "holywings-recreate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NEVER STOP FLYING \u2014 an editorial, daylife/nightlife reimagining of the Holywings homepage. Concept demo, not affiliated with Holywings or HW Group.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run lint && npm run typecheck && npm run build",
+    "e2e": "node scripts/e2e.cjs",
+    "capture": "node scripts/capture.cjs"
+  },
+  "dependencies": {
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "lucide-react": "^1.83.0",
+    "motion": "15.0.3",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "typescript": "^5"
+  }
+}

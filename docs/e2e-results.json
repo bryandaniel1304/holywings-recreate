@@ -1,0 +1,789 @@
+{
+ "base": "http://localhost:3610",
+ "ranAt": "2026-12-30T02:57:15.042Z",
+ "pass": 103,
+ "total": 103,
+ "desktop": "66/66",
+ "mobile": "30/30",
+ "reducedMotion": "7/7",
+ "results": [
+  {
+   "name": "D title mentions Holywings",
+   "pass": true,
+   "extra": "Holywings — Never Stop Flying · Recreated"
+  },
+  {
+   "name": "D default mood is night",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D WebGL canvas mounts in hero",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D h1 is Never Stop Flying",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D header transparent at top, 86px tall",
+   "pass": true,
+   "extra": {
+    "cls": "site-header",
+    "bg": "rgba(0, 0, 0, 0)",
+    "hh": 86,
+    "top": 0
+   }
+  },
+  {
+   "name": "D header gains glass + shrinks on scroll",
+   "pass": true,
+   "extra": {
+    "cls": "site-header is-scrolled",
+    "hh": 68,
+    "bg": "rgba(10, 8, 6, 0.72)",
+    "top": 0,
+    "progress": "matrix(0.0547631, 0, 0, 1, 0, 0)"
+   }
+  },
+  {
+   "name": "D scroll progress bar advances",
+   "pass": true,
+   "extra": "matrix(0.0547631, 0, 0, 1, 0, 0)"
+  },
+  {
+   "name": "D hero lede is nightlife copy",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D hero CTAs are in-page anchors",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D ticker marquee animates",
+   "pass": true,
+   "extra": "tickerMove"
+  },
+  {
+   "name": "D mood day: attr, storage, copy, palette, aria",
+   "pass": true,
+   "extra": {
+    "mood": "day",
+    "stored": "day",
+    "lede": "Beach clubs, long lunches and games that run until dusk — the bright half of the same address.",
+    "bg": "rgb(237, 228, 209)",
+    "dayPressed": "true",
+    "ruler": "true",
+    "crest": "invert(1)"
+   }
+  },
+  {
+   "name": "D day mode inverts crest to ink",
+   "pass": true,
+   "extra": "invert(1)"
+  },
+  {
+   "name": "D mood persists across reload",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D mood night restored",
+   "pass": true,
+   "extra": {
+    "mood": "night",
+    "stored": "night",
+    "lede": "Live bars, nightclubs and stages that refuse to sleep — from the first pour to the last encore."
+   }
+  },
+  {
+   "name": "D manifesto ruler switches to day",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D manifesto ruler switches back to night",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D brand tabs show live counts (24/13/4/1/5/1/0)",
+   "pass": true,
+   "extra": [
+    [
+     "brand-tab-ALL",
+     "24"
+    ],
+    [
+     "brand-tab-LIVEBAR",
+     "13"
+    ],
+    [
+     "brand-tab-NIGHTCLUB",
+     "4"
+    ],
+    [
+     "brand-tab-BEACHCLUB",
+     "1"
+    ],
+    [
+     "brand-tab-DINING",
+     "5"
+    ],
+    [
+     "brand-tab-SPORTS",
+     "1"
+    ],
+    [
+     "brand-tab-OTHERS",
+     "0"
+    ]
+   ]
+  },
+  {
+   "name": "D ALL tab lists 24 rows",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D default brand is Helen's 01/24",
+   "pass": true,
+   "extra": "01 / 24"
+  },
+  {
+   "name": "D active brand mounts an autoplaying muted loop video",
+   "pass": true,
+   "extra": {
+    "autoplay": true,
+    "muted": true,
+    "loop": true,
+    "playsInline": true,
+    "paused": false,
+    "src": "/sites/holywings/images/brands/helens.webm"
+   }
+  },
+  {
+   "name": "D brand video actually plays",
+   "pass": true,
+   "extra": true
+  },
+  {
+   "name": "D brand links point to official brand + reserve, new tab",
+   "pass": true,
+   "extra": [
+    "https://www.holywings.com/brands/helens",
+    "https://www.holywings.com/brands/helens/reserve",
+    "https://www.holywings.com/brands/helens",
+    "_blank",
+    "_blank",
+    "_blank",
+    "noopener noreferrer",
+    "noopener noreferrer",
+    "noopener noreferrer"
+   ]
+  },
+  {
+   "name": "D hovering a row swaps the stage brand",
+   "pass": true,
+   "extra": {
+    "brand": "w-superclub",
+    "name": "W Superclub",
+    "count": "04 / 24",
+    "video": "/sites/holywings/images/brands/w-superclub.webm",
+    "active": "true"
+   }
+  },
+  {
+   "name": "D brand next arrow advances to Atlas 05/24",
+   "pass": true,
+   "extra": {
+    "brand": "atlas",
+    "count": "05 / 24"
+   }
+  },
+  {
+   "name": "D brand prev arrow returns to W Superclub",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D clicking the brand card opens official page in new tab",
+   "pass": true,
+   "extra": "https://www.holywings.com/brands/w-superclub"
+  },
+  {
+   "name": "D NIGHTCLUB tab = 4 rows, starts at Golden Tiger 01/04",
+   "pass": true,
+   "extra": {
+    "rows": [
+     "Golden Tiger",
+     "W Superclub",
+     "The H Club",
+     "Tiger Hype Mart"
+    ],
+    "brand": "golden-tiger",
+    "count": "01 / 04"
+   }
+  },
+  {
+   "name": "D brand carousel wraps backwards",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D OTHERS tab shows an honest empty state",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D empty state button restores all 24 brands",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D events list has 5 rows",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D default event poster is PANDA",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D hovering an event swaps the poster + highlights row",
+   "pass": true,
+   "extra": {
+    "href": "https://www.holywings.com/events/semalam-ambyar-dfaust-29-12-2026-306",
+    "text": "Tuesday, 29 December 2026SEMALAM AMBYAR: D'FAUSTHELEN'S NIGHT MART SEMARANGView event",
+    "active": "ev-row is-active",
+    "titleColor": "rgb(255, 201, 13)"
+   }
+  },
+  {
+   "name": "D all event rows are official new-tab links",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D clicking an event opens the official event page",
+   "pass": true,
+   "extra": "https://www.holywings.com/events/semalam-ambyar-dfaust-29-12-2026-306"
+  },
+  {
+   "name": "D poster link is official + new tab",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D 6 artist posters with official new-tab links",
+   "pass": true,
+   "extra": [
+    "DJ Bullo",
+    "DJ Lenn",
+    "DJ MS Puiyi",
+    "DJ Jesse Wilde",
+    "SING ALONG CONCERT",
+    "AKASTA SOCIETEIT DE HARMONIE"
+   ]
+  },
+  {
+   "name": "D artist poster hover: colour returns, card lifts, CTA appears",
+   "pass": true,
+   "extra": {
+    "filter": "grayscale(0) contrast(1.03) brightness(1)",
+    "transform": "matrix(1, 0, 0, 1, 0, -6)",
+    "cta": "1"
+   }
+  },
+  {
+   "name": "D app: 4 benefits + 2 store badges",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D store badges official + new tab",
+   "pass": true,
+   "extra": [
+    [
+     "https://apps.apple.com/id/app/holywings/id1477590019?l=id",
+     "_blank",
+     "noopener noreferrer"
+    ],
+    [
+     "https://play.google.com/store/apps/details?id=holywings.id.android&pli=1",
+     "_blank",
+     "noopener noreferrer"
+    ]
+   ]
+  },
+  {
+   "name": "D concierge: night room is gold, card ink, submit disabled",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D outlet panel opens with 14 options",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D outlet cities are cleaned (no brand names in city field)",
+   "pass": true,
+   "extra": []
+  },
+  {
+   "name": "D outlet search is focused on open",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D outlet search filters to Jakarta",
+   "pass": true,
+   "extra": 3
+  },
+  {
+   "name": "D outlet search shows an empty state",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D choosing an outlet closes the panel and fills the field",
+   "pass": true,
+   "extra": {
+    "triggerText": "GOLDEN TIGER SEMARANG SEMARANG",
+    "pickedName": "GOLDEN TIGER SEMARANG"
+   }
+  },
+  {
+   "name": "D submit still disabled without a date",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D date formats into the field",
+   "pass": true,
+   "extra": "Thu, 31 Dec 2026"
+  },
+  {
+   "name": "D submit enables once outlet + date exist",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D reservation summary modal opens",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D modal summarises outlet + date, states it is a demo",
+   "pass": true,
+   "extra": "Almost yours HOLD THAT THOUGHT. ROOM GOLDEN TIGER SEMARANG SEMARANG NIGHT Thu, 31 Dec 2026 TABLE FOR YOUR PARTY, AT YOUR TIME This is an independent concept demo — nothing was book"
+  },
+  {
+   "name": "D modal hands off to official reservation page",
+   "pass": true,
+   "extra": {
+    "href": "https://www.holywings.com/brands/reserve",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   }
+  },
+  {
+   "name": "D modal locks page scroll",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D Escape closes modal and returns focus to submit",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D Escape closes the outlet panel",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D Edit details closes the modal and keeps selections",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D day mode: concierge turns ink, card turns gold, app stays dark",
+   "pass": true,
+   "extra": {
+    "concierge": "rgb(23, 18, 12)",
+    "card": "rgb(255, 201, 13)",
+    "appTitle": "rgb(246, 240, 228)",
+    "appNightTitle": "rgb(246, 240, 228)"
+   }
+  },
+  {
+   "name": "D dispatch: 2 official news cards in new tabs",
+   "pass": true,
+   "extra": [
+    "Global Recognition: Vote Holyw",
+    "Get Ready to Party! Mandarin B"
+   ]
+  },
+  {
+   "name": "D dispatch media blends its bottom edge into the page",
+   "pass": true,
+   "extra": "linear-gradient(rgba(0, 0, 0, 0), rgb(8, 7, 6) 96%)"
+  },
+  {
+   "name": "D footer: giant slogan, gold legal bar, disclaimer, no overflow",
+   "pass": true,
+   "extra": {
+    "giant": "Never stop flying.",
+    "bottomBg": "rgb(255, 201, 13)",
+    "disclaimer": "A fan-made concept recreation for portfolio and education. Not affiliated with, sponsored by, or endorsed by Holywings or HW Group Indonesia. All trademarks, logos, photography, video and copy belong to their respective owners.",
+    "overflow": 0
+   }
+  },
+  {
+   "name": "D back-to-top scrolls to the hero",
+   "pass": true,
+   "extra": 0
+  },
+  {
+   "name": "D every outbound link opens a new tab with noopener",
+   "pass": true,
+   "extra": {
+    "total": 42,
+    "bad": []
+   }
+  },
+  {
+   "name": "D desktop has no horizontal overflow",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "D desktop console is clean",
+   "pass": true,
+   "extra": []
+  },
+  {
+   "name": "D desktop made no failed local requests",
+   "pass": true,
+   "extra": []
+  },
+  {
+   "name": "M burger visible, desktop nav hidden",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "M WebGL canvas mounts on mobile",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "M hero fits 390: title inset 16, CTAs stacked full width",
+   "pass": true,
+   "extra": {
+    "t": [
+     16,
+     358,
+     468
+    ],
+    "a": [
+     [
+      16,
+      358,
+      710
+     ],
+     [
+      16,
+      358,
+      768
+     ]
+    ],
+    "sw": 390,
+    "iw": 390
+   }
+  },
+  {
+   "name": "M menu opens as a dialog and locks scroll",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "M menu lists the six chapters",
+   "pass": true,
+   "extra": [
+    "The Lineup",
+    "What's On",
+    "Artists",
+    "The App",
+    "Concierge",
+    "Dispatch"
+   ]
+  },
+  {
+   "name": "M focus moves into the menu",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "M drawer mood toggle switches to day",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "M drawer mood toggle switches back to night",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "M menu link closes the menu and scrolls to Brands",
+   "pass": true,
+   "extra": {
+    "open": false,
+    "top": 85,
+    "locked": false
+   }
+  },
+  {
+   "name": "M focus returns to the burger after closing",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "M brands stage shows Helen's, card 358 wide",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "M DINING filter -> 5 chips, starts Rocca 01/05",
+   "pass": true,
+   "extra": {
+    "chips": [
+     "Rocca",
+     "Phoenix",
+     "YesChef!",
+     "Dirty Little Secret",
+     "Maria"
+    ],
+    "brand": "rocca",
+    "count": "01 / 05"
+   }
+  },
+  {
+   "name": "M chip switches the stage brand to Maria",
+   "pass": true,
+   "extra": {
+    "brand": "maria"
+   }
+  },
+  {
+   "name": "M brand next arrow wraps back to Rocca",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "M brand action buttons stack full width",
+   "pass": true,
+   "extra": [
+    [
+     358,
+     16
+    ],
+    [
+     358,
+     16
+    ]
+   ]
+  },
+  {
+   "name": "M events become a swipeable snap rail of 5 cards",
+   "pass": true,
+   "extra": {
+    "n": 5,
+    "sw": 1556,
+    "cw": 390,
+    "first": 294,
+    "gap": 14,
+    "hrefs": [
+     "https://www.holywings.com/events/panda-29-12-2026-641",
+     "https://www.holywings.com/events/breakdown-29-12-2026-59",
+     "https://www.holywings.com/events/semalam-ambyar-dfaust-29-12-2026-306",
+     "https://www.holywings.com/events/semalam-ambyar-kala-29-12-2026-294",
+     "https://www.holywings.com/events/semalam-ambyar-the-pumpkins-29-12-2026-520"
+    ]
+   }
+  },
+  {
+   "name": "M event rail scrolls to the last poster",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "M event rail does not widen the page",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "M artists wall: 2 columns, second column staggered, note spans full width",
+   "pass": true,
+   "extra": [
+    {
+     "top": 390,
+     "w": 173,
+     "left": 16
+    },
+    {
+     "top": 412,
+     "w": 173,
+     "left": 201
+    },
+    {
+     "top": 655,
+     "w": 173,
+     "left": 16
+    },
+    {
+     "top": 677,
+     "w": 173,
+     "left": 201
+    },
+    {
+     "top": 947,
+     "w": 173,
+     "left": 16
+    },
+    {
+     "top": 969,
+     "w": 173,
+     "left": 201
+    },
+    {
+     "top": 1238,
+     "w": 358,
+     "left": 16
+    }
+   ]
+  },
+  {
+   "name": "M app: phone + 4 benefits + 2 store badges",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "M outlet panel fits the viewport",
+   "pass": true,
+   "extra": {
+    "x": 34,
+    "y": 393.40625,
+    "width": 322,
+    "height": 312
+   }
+  },
+  {
+   "name": "M outlet search + pick works in flow",
+   "pass": true,
+   "extra": {
+    "mOptCount": 1,
+    "mOptName": "SUPERHOUSE PASKAL BANDUNG"
+   }
+  },
+  {
+   "name": "M date formats in the field",
+   "pass": true,
+   "extra": "Sat, 9 Jan 2027"
+  },
+  {
+   "name": "M summary modal fits viewport and shows the pick",
+   "pass": true,
+   "extra": {
+    "x": 16,
+    "y": 136.078125,
+    "width": 358,
+    "height": 571.84375
+   }
+  },
+  {
+   "name": "M modal close button works",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "M dispatch: 2 cards stacked",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "M footer stacks cleanly with no overflow",
+   "pass": true,
+   "extra": {
+    "right": 374,
+    "w": 358,
+    "sw": 390,
+    "iw": 390,
+    "cols": [
+     358,
+     358,
+     358,
+     358
+    ],
+    "legal": 2
+   }
+  },
+  {
+   "name": "M all outbound links are new-tab + noopener",
+   "pass": true,
+   "extra": 42
+  },
+  {
+   "name": "M mobile console is clean",
+   "pass": true,
+   "extra": []
+  },
+  {
+   "name": "M mobile made no failed local requests",
+   "pass": true,
+   "extra": []
+  },
+  {
+   "name": "R ticker marquee is stopped under reduced motion",
+   "pass": true,
+   "extra": "none"
+  },
+  {
+   "name": "R hero headline is fully settled (no hidden transform)",
+   "pass": true,
+   "extra": "none"
+  },
+  {
+   "name": "R looping app animations are disabled",
+   "pass": true,
+   "extra": "none"
+  },
+  {
+   "name": "R brand stage does not mount autoplay video",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "R brand switching still works without motion",
+   "pass": true,
+   "extra": null
+  },
+  {
+   "name": "R reduced-motion page renders without console errors",
+   "pass": true,
+   "extra": []
+  },
+  {
+   "name": "R reduced-motion page renders without failed requests",
+   "pass": true,
+   "extra": []
+  }
+ ]
+}

@@ -1,0 +1,486 @@
+{
+  "generatedAt": "2026-12-29T09:45:07.038Z",
+  "source": "https://www.holywings.com (snapshot 2026-12-29)",
+  "brands": [
+    {
+      "id": 1,
+      "slug": "helens",
+      "name": "Helen's",
+      "category": "LIVEBAR",
+      "categoryLabel": "Live Bar",
+      "text": "THE PLACE WHERE CELEBRATION FEELS ALIVE",
+      "label": "JAKARTA, TANGERANG & 4 OTHER CITIES",
+      "thumb": "/sites/holywings/images/brands/helens-thumb.webp",
+      "logo": "/sites/holywings/images/brands/helens-logo.webp",
+      "video": "/sites/holywings/images/brands/helens.webm"
+    },
+    {
+      "id": 2,
+      "slug": "gold-dragon",
+      "name": "Gold Dragon",
+      "category": "LIVEBAR",
+      "categoryLabel": "Live Bar",
+      "text": "A PREMIUM BAR FOR EVERYONE TO ENJOY WITH LUXURIOUS AND CLASSY VIBE",
+      "label": "BEKASI, YOGYAKARTA, MEDAN, PALEMBANG, MANADO",
+      "thumb": "/sites/holywings/images/brands/gold-dragon-thumb.webp",
+      "logo": "/sites/holywings/images/brands/gold-dragon-logo.webp",
+      "video": "/sites/holywings/images/brands/gold-dragon.webm"
+    },
+    {
+      "id": 3,
+      "slug": "golden-tiger",
+      "name": "Golden Tiger",
+      "category": "NIGHTCLUB",
+      "categoryLabel": "Night Club",
+      "text": "MODERN NIGHTCLUB WITH FUSION OF DESIGN AND ENTERTAINMENT",
+      "label": "JAKARTA, MAKASSAR & 5 OTHER CITIES",
+      "thumb": "/sites/holywings/images/brands/golden-tiger-thumb.webp",
+      "logo": "/sites/holywings/images/brands/golden-tiger-logo.webp",
+      "video": "/sites/holywings/images/brands/golden-tiger.webm"
+    },
+    {
+      "id": 4,
+      "slug": "w-superclub",
+      "name": "W Superclub",
+      "category": "NIGHTCLUB",
+      "categoryLabel": "Night Club",
+      "text": "EXCLUSIVE SOCIAL NIGHTCLUB COMBINING DESIGN, TECHNOLOGY, AND HIGH-CLASS SERVICES",
+      "label": "JAKARTA",
+      "thumb": "/sites/holywings/images/brands/w-superclub-thumb.webp",
+      "logo": "/sites/holywings/images/brands/w-superclub-logo.webp",
+      "video": "/sites/holywings/images/brands/w-superclub.webm"
+    },
+    {
+      "id": 5,
+      "slug": "atlas",
+      "name": "Atlas",
+      "category": "BEACHCLUB",
+      "categoryLabel": "Beach Club",
+      "text": "THE BIGGEST BEACH CLUB IN THE WORLD",
+      "label": "BALI",
+      "thumb": "/sites/holywings/images/brands/atlas-thumb.webp",
+      "logo": "/sites/holywings/images/brands/atlas-logo.webp",
+      "video": "/sites/holywings/images/brands/atlas.webm"
+    },
+    {
+      "id": 7,
+      "slug": "rocca",
+      "name": "Rocca",
+      "category": "DINING",
+      "categoryLabel": "Dining",
+      "text": "BRINGIN ITALY'S WARMTH AND ASIA'S CHARM TO THE HEART OF BSD",
+      "label": "TANGERANG",
+      "thumb": "/sites/holywings/images/brands/rocca-thumb.webp",
+      "logo": "/sites/holywings/images/brands/rocca-logo.webp",
+      "video": "/sites/holywings/images/brands/rocca.webm"
+    },
+    {
+      "id": 8,
+      "slug": "phoenix",
+      "name": "Phoenix",
+      "category": "DINING",
+      "categoryLabel": "Dining",
+      "text": "THE EXQUISITE BASH OF NORTH; DISCOVER MODERN GASTRONOMY AT ITS FINEST.",
+      "label": "JAKARTA",
+      "thumb": "/sites/holywings/images/brands/phoenix-thumb.webp",
+      "logo": "/sites/holywings/images/brands/phoenix-logo.webp",
+      "video": null
+    },
+    {
+      "id": 10,
+      "slug": "the-h-club",
+      "name": "The H Club",
+      "category": "NIGHTCLUB",
+      "categoryLabel": "Night Club",
+      "text": "THE BIGGEST NIGHTCLUB IN ASIA FRAMING THE WORLD - CLASS STAGE IN JAKARTA, INDONESIA",
+      "label": "JAKARTA",
+      "thumb": "/sites/holywings/images/brands/the-h-club-thumb.webp",
+      "logo": "/sites/holywings/images/brands/the-h-club-logo.webp",
+      "video": null
+    },
+    {
+      "id": 11,
+      "slug": "cabin",
+      "name": "Cabin",
+      "category": "LIVEBAR",
+      "categoryLabel": "Live Bar",
+      "text": "VIBE IN THE CITY CENTER OFFERS LIVE ENTERTAINMENT, A COZY LOUNGE, AND A GREAT ATMOSPHERE.",
+      "label": "BOGOR",
+      "thumb": "/sites/holywings/images/brands/cabin-thumb.webp",
+      "logo": "/sites/holywings/images/brands/cabin-logo.webp",
+      "video": "/sites/holywings/images/brands/cabin.webm"
+    },
+    {
+      "id": 12,
+      "slug": "livehouse",
+      "name": "Livehouse",
+      "category": "LIVEBAR",
+      "categoryLabel": "Live Bar",
+      "text": "A PREMIER DESTINATION FOR THOSE SEEKING AN IMMERSIVE LIVE MUSIC EXPERIENCE",
+      "label": "JAKARTA, BATAM, SEMARANG, PEKANBARU",
+      "thumb": "/sites/holywings/images/brands/livehouse-thumb.webp",
+      "logo": "/sites/holywings/images/brands/livehouse-logo.webp",
+      "video": "/sites/holywings/images/brands/livehouse.webm"
+    },
+    {
+      "id": 15,
+      "slug": "helens-night-mart",
+      "name": "Helens Night Mart",
+      "category": "LIVEBAR",
+      "categoryLabel": "Live Bar",
+      "text": "THE FIRST DIY COCKTAIL SHOP IN INDONESIA WITH A TRENDY MINI-MART CONCEPT",
+      "label": "JAKARTA, MAKASSAR, JOGJAKARTA, SEMARANG",
+      "thumb": "/sites/holywings/images/brands/helens-night-mart-thumb.webp",
+      "logo": "/sites/holywings/images/brands/helens-night-mart-logo.webp",
+      "video": "/sites/holywings/images/brands/helens-night-mart.webm"
+    },
+    {
+      "id": 16,
+      "slug": "phoenix-club",
+      "name": "Phoenix Club",
+      "category": "LIVEBAR",
+      "categoryLabel": "Live Bar",
+      "text": "Nestled in the heart of Menteng, Phoenix Club stands as the ultimate social heaven",
+      "label": "JAKARTA",
+      "thumb": "/sites/holywings/images/brands/phoenix-club-thumb.webp",
+      "logo": "/sites/holywings/images/brands/phoenix-club-logo.webp",
+      "video": null
+    },
+    {
+      "id": 18,
+      "slug": "mimi-livehouse",
+      "name": "Mimi Livehouse",
+      "category": "LIVEBAR",
+      "categoryLabel": "Live Bar",
+      "text": "INDONESIA'S FIRST MANDARIN BAR, BLENDING VIBRANT NIGHTLIFE WITH LIVE ENTERTAINMENT.",
+      "label": "JAKARTA",
+      "thumb": "/sites/holywings/images/brands/mimi-livehouse-thumb.webp",
+      "logo": "/sites/holywings/images/brands/mimi-livehouse-logo.webp",
+      "video": "/sites/holywings/images/brands/mimi-livehouse.webm"
+    },
+    {
+      "id": 19,
+      "slug": "ambyar-super-club",
+      "name": "Ambyar Super Club",
+      "category": "LIVEBAR",
+      "categoryLabel": "Live Bar",
+      "text": "A NEW NEXT-LEVEL CONCEPT IN DANGDUT, PRESENTING MORE GIMMICKS EVERY NIGHT.",
+      "label": "JAKARTA, SURABAYA",
+      "thumb": "/sites/holywings/images/brands/ambyar-super-club-thumb.webp",
+      "logo": "/sites/holywings/images/brands/ambyar-super-club-logo.webp",
+      "video": "/sites/holywings/images/brands/ambyar-super-club.webm"
+    },
+    {
+      "id": 21,
+      "slug": "superhouse",
+      "name": "Superhouse",
+      "category": "LIVEBAR",
+      "categoryLabel": "Live Bar",
+      "text": "SPECTACULAR POP MUSIC CONCERT EVERY NIGHT WITH MODERN-CLASSIC ELEGANCE LIVEHOUSE",
+      "label": "JAKARTA, SURABAYA",
+      "thumb": "/sites/holywings/images/brands/superhouse-thumb.webp",
+      "logo": "/sites/holywings/images/brands/superhouse-logo.webp",
+      "video": "/sites/holywings/images/brands/superhouse.webm"
+    },
+    {
+      "id": 28,
+      "slug": "xiao-mei-mei",
+      "name": "Xiao Mei Mei",
+      "category": "LIVEBAR",
+      "categoryLabel": "Live Bar",
+      "text": "Blends Chinese tradition with vibrant entertainment, offering nostalgic flavors, a lively atmosphere, and a warm space for cherished gatherings.",
+      "label": "SURABAYA",
+      "thumb": "/sites/holywings/images/brands/xiao-mei-mei-thumb.webp",
+      "logo": "/sites/holywings/images/brands/xiao-mei-mei-logo.webp",
+      "video": null
+    },
+    {
+      "id": 29,
+      "slug": "h-bar",
+      "name": "H Bar",
+      "category": "LIVEBAR",
+      "categoryLabel": "Live Bar",
+      "text": "Asia's Best Social Bar",
+      "label": "JAKARTA, KUALA LUMPUR",
+      "thumb": "/sites/holywings/images/brands/h-bar-thumb.webp",
+      "logo": "/sites/holywings/images/brands/h-bar-logo.webp",
+      "video": null
+    },
+    {
+      "id": 32,
+      "slug": "helens-tori-mart",
+      "name": "Helens Tori Mart",
+      "category": "LIVEBAR",
+      "categoryLabel": "Live Bar",
+      "text": "Helens Night Mart with a bar concept like in Japan, with yakitori food.",
+      "label": "Jakarta",
+      "thumb": "/sites/holywings/images/brands/helens-tori-mart-thumb.webp",
+      "logo": "/sites/holywings/images/brands/helens-tori-mart-logo.webp",
+      "video": null
+    },
+    {
+      "id": 33,
+      "slug": "yeschef",
+      "name": "YesChef!",
+      "category": "DINING",
+      "categoryLabel": "Dining",
+      "text": "The First Fun Dining Experience in Indonesia",
+      "label": "",
+      "thumb": "/sites/holywings/images/brands/yeschef-thumb.webp",
+      "logo": "/sites/holywings/images/brands/yeschef-logo.webp",
+      "video": null
+    },
+    {
+      "id": 37,
+      "slug": "tiger-hype-mart",
+      "name": "Tiger Hype Mart",
+      "category": "NIGHTCLUB",
+      "categoryLabel": "Night Club",
+      "text": "A minimart-style bar to chill, drink, and hang out with no minimum charge, just good vibes.",
+      "label": "MAKASSAR",
+      "thumb": "/sites/holywings/images/brands/tiger-hype-mart-thumb.webp",
+      "logo": "/sites/holywings/images/brands/tiger-hype-mart-logo.webp",
+      "video": null
+    },
+    {
+      "id": 38,
+      "slug": "dirty-little-secret",
+      "name": "Dirty Little Secret",
+      "category": "DINING",
+      "categoryLabel": "Dining",
+      "text": "Come together to drink, sing, dance, and relive the good old days.",
+      "label": "Bringing back the carefree spirit of the '90s and 2000s.",
+      "thumb": "/sites/holywings/images/brands/dirty-little-secret-thumb.webp",
+      "logo": "/sites/holywings/images/brands/dirty-little-secret-logo.webp",
+      "video": null
+    },
+    {
+      "id": 41,
+      "slug": "h-social-club",
+      "name": "H Social Club",
+      "category": "LIVEBAR",
+      "categoryLabel": "Live Bar",
+      "text": "Not your usual nightclub. Not your average bar. It’s a Sing-Along Party & Rnb Vibes — More intimate than a club. More vibrant than a bar.",
+      "label": "Jakarta",
+      "thumb": "/sites/holywings/images/brands/h-social-club-thumb.webp",
+      "logo": "/sites/holywings/images/brands/h-social-club-logo.webp",
+      "video": null
+    },
+    {
+      "id": 125,
+      "slug": "holywings-sport-club",
+      "name": "Holywings Sport Club",
+      "category": "SPORTS",
+      "categoryLabel": "Sports",
+      "text": "THE PLACE TO FLY HIGHER",
+      "label": "",
+      "thumb": "/sites/holywings/images/brands/holywings-sport-club-thumb.webp",
+      "logo": "/sites/holywings/images/brands/holywings-sport-club-logo.webp",
+      "video": null
+    },
+    {
+      "id": 151,
+      "slug": "maria",
+      "name": "Maria",
+      "category": "DINING",
+      "categoryLabel": "Dining",
+      "text": "Maria - Pasta Bar",
+      "label": "",
+      "thumb": "/sites/holywings/images/brands/maria-thumb.webp",
+      "logo": "/sites/holywings/images/brands/maria-logo.webp",
+      "video": null
+    }
+  ],
+  "events": [
+    {
+      "id": 67324,
+      "slug": "panda-29-12-2026-641",
+      "title": "PANDA",
+      "outlet": "HELEN'S NIGHT MART TEGAL",
+      "image": "/sites/holywings/images/events/panda-29-12-2026-641.webp",
+      "date": "2026-12-29",
+      "featured": true,
+      "href": "https://www.holywings.com/events/panda-29-12-2026-641"
+    },
+    {
+      "id": 68369,
+      "slug": "breakdown-29-12-2026-59",
+      "title": "BREAKDOWN",
+      "outlet": "GOLDEN TIGER SEMARANG",
+      "image": "/sites/holywings/images/events/breakdown-29-12-2026-59.webp",
+      "date": "2026-12-29",
+      "featured": false,
+      "href": "https://www.holywings.com/events/breakdown-29-12-2026-59"
+    },
+    {
+      "id": 68519,
+      "slug": "semalam-ambyar-dfaust-29-12-2026-306",
+      "title": "SEMALAM AMBYAR: D'FAUST",
+      "outlet": "HELEN'S NIGHT MART SEMARANG",
+      "image": "/sites/holywings/images/events/semalam-ambyar-dfaust-29-12-2026-306.webp",
+      "date": "2026-12-29",
+      "featured": false,
+      "href": "https://www.holywings.com/events/semalam-ambyar-dfaust-29-12-2026-306"
+    },
+    {
+      "id": 68604,
+      "slug": "semalam-ambyar-kala-29-12-2026-294",
+      "title": "SEMALAM AMBYAR: KALA",
+      "outlet": "HELEN'S NIGHT MART YOGYAKARTA",
+      "image": "/sites/holywings/images/events/semalam-ambyar-kala-29-12-2026-294.webp",
+      "date": "2026-12-29",
+      "featured": false,
+      "href": "https://www.holywings.com/events/semalam-ambyar-kala-29-12-2026-294"
+    },
+    {
+      "id": 68629,
+      "slug": "semalam-ambyar-the-pumpkins-29-12-2026-520",
+      "title": "SEMALAM AMBYAR: THE PUMPKINS",
+      "outlet": "HELEN'S NIGHT MART CIREBON",
+      "image": "/sites/holywings/images/events/semalam-ambyar-the-pumpkins-29-12-2026-520.webp",
+      "date": "2026-12-29",
+      "featured": false,
+      "href": "https://www.holywings.com/events/semalam-ambyar-the-pumpkins-29-12-2026-520"
+    }
+  ],
+  "artists": [
+    {
+      "id": 410,
+      "slug": "dj-bullo",
+      "name": "DJ Bullo",
+      "type": "Disc jockey",
+      "image": "/sites/holywings/images/artists/dj-bullo.webp",
+      "href": "https://www.holywings.com/artists/dj-bullo"
+    },
+    {
+      "id": 413,
+      "slug": "dj-lenn",
+      "name": "DJ Lenn",
+      "type": "Disc jockey",
+      "image": "/sites/holywings/images/artists/dj-lenn.webp",
+      "href": "https://www.holywings.com/artists/dj-lenn"
+    },
+    {
+      "id": 416,
+      "slug": "dj-ms-puiyi",
+      "name": "DJ MS Puiyi",
+      "type": "Disc jockey",
+      "image": "/sites/holywings/images/artists/dj-ms-puiyi.webp",
+      "href": "https://www.holywings.com/artists/dj-ms-puiyi"
+    },
+    {
+      "id": 419,
+      "slug": "dj-jesse-wilde",
+      "name": "DJ Jesse Wilde",
+      "type": "Disc jockey",
+      "image": "/sites/holywings/images/artists/dj-jesse-wilde.webp",
+      "href": "https://www.holywings.com/artists/dj-jesse-wilde"
+    },
+    {
+      "id": 559,
+      "slug": "sing-along-concert",
+      "name": "SING ALONG CONCERT",
+      "type": "Band",
+      "image": "/sites/holywings/images/artists/sing-along-concert.webp",
+      "href": "https://www.holywings.com/artists/sing-along-concert"
+    },
+    {
+      "id": 881,
+      "slug": "akasta-societeit-de-harmonie",
+      "name": "AKASTA SOCIETEIT DE HARMONIE",
+      "type": "Band",
+      "image": "/sites/holywings/images/artists/akasta-societeit-de-harmonie.webp",
+      "href": "https://www.holywings.com/artists/akasta-societeit-de-harmonie"
+    }
+  ],
+  "articles": [
+    {
+      "id": 2775,
+      "slug": "global-recognition-vote-holywings-group-for-dj-mag-top-100-clubs-2026",
+      "title": "Global Recognition: Vote Holywings Group for DJ Mag Top 100 Clubs 2026!",
+      "image": "/sites/holywings/images/news/global-recognition-vote-holywings-group-for-dj-mag-top-100-clubs-2026.png",
+      "dateLabel": "Sat, 21 Feb 2026",
+      "href": "https://www.holywings.com/news/global-recognition-vote-holywings-group-for-dj-mag-top-100-clubs-2026"
+    },
+    {
+      "id": 2435,
+      "slug": "mandarin-breakbeat-at-mimi-livehouse",
+      "title": "Get Ready to Party! Mandarin Breakbeat at Mimi Livehouse Will Make You Auto Dance with Mimi Chindo Beat!",
+      "image": "/sites/holywings/images/news/mandarin-breakbeat-at-mimi-livehouse.png",
+      "dateLabel": "Fri, 29 Aug 2025",
+      "href": "https://www.holywings.com/news/mandarin-breakbeat-at-mimi-livehouse"
+    }
+  ],
+  "outlets": [
+    {
+      "id": 641,
+      "name": "HELEN'S NIGHT MART TEGAL",
+      "city": "HELENS NIGHT MART"
+    },
+    {
+      "id": 59,
+      "name": "GOLDEN TIGER SEMARANG",
+      "city": "SEMARANG"
+    },
+    {
+      "id": 306,
+      "name": "HELEN'S NIGHT MART SEMARANG",
+      "city": "SEMARANG"
+    },
+    {
+      "id": 294,
+      "name": "HELEN'S NIGHT MART YOGYAKARTA",
+      "city": "YOGYAKARTA"
+    },
+    {
+      "id": 520,
+      "name": "HELEN'S NIGHT MART CIREBON",
+      "city": "CIREBON"
+    },
+    {
+      "id": 331,
+      "name": "HELEN'S NIGHT MART SOLO",
+      "city": "HELENS NIGHT MART"
+    },
+    {
+      "id": 96,
+      "name": "GOLD DRAGON MEDAN",
+      "city": "MEDAN"
+    },
+    {
+      "id": 671,
+      "name": "NOYA X HOLYWINGS",
+      "city": "JAKARTA"
+    },
+    {
+      "id": 28,
+      "name": "W SUPERCLUB JAKARTA",
+      "city": "JAKARTA"
+    },
+    {
+      "id": 268,
+      "name": "HW SUPERHOUSE SATRIO",
+      "city": "JAKARTA"
+    },
+    {
+      "id": 33,
+      "name": "SUPERHOUSE PASKAL BANDUNG",
+      "city": "BANDUNG"
+    },
+    {
+      "id": 65,
+      "name": "LIVEHOUSE QBIG",
+      "city": "TANGERANG"
+    },
+    {
+      "id": 465,
+      "name": "HELEN'S PLAY MART MALANG",
+      "city": "HELENS NIGHT MART"
+    },
+    {
+      "id": 615,
+      "name": "W SUPERCLUB SAMARINDA",
+      "city": "SAMARINDA"
+    }
+  ]
+}
